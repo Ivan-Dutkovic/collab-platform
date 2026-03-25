@@ -1,7 +1,7 @@
 # Collab Platform – Backend
 
 A multi-tenant collaborative task management backend built with Spring Boot.
-The platform provides secure authentication using JWT access tokens and refresh tokens, authorization for tenants and projects, and task workflows designed for real-world collaboration use cases.
+The platform provides secure authentication using JWT access tokens and refresh tokens, authorization for tenants and projects, and task workflows designed for real-world collaboration.
 
 ---
 
